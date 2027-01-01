@@ -1,5 +1,5 @@
 ---
-name: cybersecurity
+name: web-application-security
 description: Implement and review application security across authentication, authorization, input validation, injection prevention, browser security, API protection, secrets management, dependencies, backups, and monitoring. Use when developing, reviewing, securing, or preparing applications for production.
 ---
 

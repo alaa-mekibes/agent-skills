@@ -1,5 +1,5 @@
 ---
-name: email-verification
+name: provider-aware-inbox-navigation
 description: Implement provider-aware Open Inbox buttons for email verification, registration, password reset, magic-link authentication, and email address confirmation flows.
 ---
 
